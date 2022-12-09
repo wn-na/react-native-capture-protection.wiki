@@ -2,6 +2,8 @@
 
 ## addEventListener
 
+Platform: **`iOS`**
+
 ### Using
 
 ```javascript
@@ -13,6 +15,8 @@ CaptureProtection.addEventListener(({ status, isPrevent }) => {
 ---
 
 ## setScreenRecordScreenWithText
+
+Platform: **`iOS`**
 
 setting `record protect screen` when draw `preventScreenRecord` and screen is recording
 
@@ -26,6 +30,8 @@ CaptureProtection.setScreenRecordScreenWithText("WRITE_TEXT");
 
 ## setScreenRecordScreenWithImage
 
+Platform: **`iOS`**
+
 setting `record protect screen` when draw `preventScreenRecord` and screen is recording
 
 ### Using
@@ -37,6 +43,8 @@ CaptureProtection.setScreenRecordScreenWithImage(require("image.png"));
 ---
 
 ## allowScreenshot
+
+Platform: **`iOS`**
 
 disable prevent screenshot event, if use `true` parameter, remove take screenshot event
 
@@ -53,6 +61,8 @@ await CaptureProtection.allowScreenshot(true);
 
 ## preventScreenshot
 
+Platform: **`iOS`**
+
 prevent screenshot event, if user take screenshot, screenshot image will show black screen
 
 ### Using
@@ -64,6 +74,8 @@ await CaptureProtection.preventScreenshot();
 ---
 
 ## allowScreenRecord
+
+Platform: **`iOS`**
 
 disable prevent screen recording event, if use `true` parameter, remove take screen recording event
 
@@ -79,6 +91,8 @@ await CaptureProtection.allowScreenRecord(true);
 ---
 
 ## preventScreenRecord
+
+Platform: **`iOS`**
 
 prevent screen recording event, if user recording screen, screen change `record protect screen`
 
@@ -97,6 +111,8 @@ await CaptureProtection.preventScreenRecord(true);
 
 ## addScreenshotListener
 
+Platform: **`iOS`**
+
 regist screenshot listener
 
 ### Using
@@ -108,6 +124,8 @@ await CaptureProtection.addScreenshotListener();
 ---
 
 ## removeScreenshotListener
+
+Platform: **`iOS`**
 
 remove screenshot listener
 
@@ -121,6 +139,8 @@ await CaptureProtection.removeScreenshotListener();
 
 ## addScreenRecordListener
 
+Platform: **`iOS`**
+
 regist screen record listener
 
 ### Using
@@ -133,6 +153,8 @@ await CaptureProtection.addScreenRecordListener();
 
 ## removeScreenRecordListener
 
+Platform: **`iOS`**
+
 remove screen record listener
 
 ### Using
@@ -144,6 +166,8 @@ await CaptureProtection.removeScreenRecordListener();
 ---
 
 ## hasListener
+
+Platform: **`iOS`**
 
 return listener regist status
 
@@ -164,6 +188,8 @@ if (captureListener?.screenshot) {
 
 ## isScreenRecording
 
+Platform: **`iOS`**
+
 return user recoding screen now
 
 ### Using
@@ -179,6 +205,8 @@ if (isScreenRecord) {
 ---
 
 ## getPreventStatus
+
+Platform: **`iOS`**
 
 return prevent event status
 
