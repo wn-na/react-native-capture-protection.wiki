@@ -44,7 +44,7 @@ CaptureProtection.setScreenRecordScreenWithImage(require("image.png"));
 
 ## allowScreenshot
 
-Platform: **`iOS`**
+Platform: **`iOS`**, **`Android v1.1.0⬆️`**
 
 disable prevent screenshot event, if use `true` parameter, remove take screenshot event
 
@@ -61,7 +61,7 @@ await CaptureProtection.allowScreenshot(true);
 
 ## preventScreenshot
 
-Platform: **`iOS`**
+Platform: **`iOS`**, **`Android v1.1.0⬆️`**
 
 prevent screenshot event, if user take screenshot, screenshot image will show black screen
 
@@ -75,7 +75,7 @@ await CaptureProtection.preventScreenshot();
 
 ## allowScreenRecord
 
-Platform: **`iOS`**
+Platform: **`iOS`**, **`Android v1.1.0⬆️`**
 
 disable prevent screen recording event, if use `true` parameter, remove take screen recording event
 
@@ -92,7 +92,7 @@ await CaptureProtection.allowScreenRecord(true);
 
 ## preventScreenRecord
 
-Platform: **`iOS`**
+Platform: **`iOS`**, **`Android v1.1.0⬆️`**
 
 prevent screen recording event, if user recording screen, screen change `record protect screen`
 
@@ -206,7 +206,7 @@ if (isScreenRecord) {
 
 ## getPreventStatus
 
-Platform: **`iOS`**
+Platform: **`iOS`**, **`Android v1.1.0⬆️`**
 
 return prevent event status
 
