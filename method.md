@@ -1,5 +1,59 @@
 # method
 
+---
+
+## CaptureProtectionProvider
+
+Platform: **`iOS v1.5.0⬆️`**, **`Android v1.5.0⬆️`**
+
+Context Api Provider
+
+recommend use top-level
+
+### Using
+
+```javascript
+export default function App() {
+  return (
+    <CaptureProtectionProvider>
+      <NavigationContainer> 
+         {...}
+      </NavigationContainer>
+    </CaptureProtectionProvider>
+  );
+}
+
+```
+
+## useCaptureProtection
+
+Platform: **`iOS v1.5.0⬆️`**, **`Android v1.5.0⬆️`**
+
+custom hook with CaptureProtectionProvider
+
+it return `isPrevent`, `status` as var, `bindProtection`, `releaseProtection` as function
+
+`releaseProtection(rollback?:boolean)` return allow all capture event
+
+`bindProtection()` return prevent all capture event
+
+### Using
+
+```javascript
+  const { isPrevent, status, bindProtection, releaseProtection } = useCaptureProtection();
+
+  React.useEffect(() => {
+    bindProtection();
+    return () => {
+      releaseProtection(true);
+    };
+  }, []);
+
+ ...
+
+```
+---
+
 ## addEventListener
 
 Platform: **`iOS`**
