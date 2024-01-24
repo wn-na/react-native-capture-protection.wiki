@@ -56,7 +56,7 @@ it return `isPrevent`, `status` as var, `bindProtection`, `releaseProtection` as
 
 ## addEventListener
 
-Platform: **`iOS`**
+Platform: **`iOS`**, **`Android v1.9.2⬆️`**
 
 ### Using
 
@@ -165,7 +165,7 @@ await CaptureProtection.preventScreenRecord(true);
 
 ## addScreenshotListener
 
-Platform: **`iOS`**
+Platform: **`iOS`**, **`Android v1.9.2⬆️`**
 
 regist screenshot listener
 
@@ -179,7 +179,7 @@ await CaptureProtection.addScreenshotListener();
 
 ## removeScreenshotListener
 
-Platform: **`iOS`**
+Platform: **`iOS`**, **`Android v1.9.2⬆️`**
 
 remove screenshot listener
 
@@ -221,7 +221,7 @@ await CaptureProtection.removeScreenRecordListener();
 
 ## hasListener
 
-Platform: **`iOS`**
+Platform: **`iOS`**, **`Android v1.9.2⬆️`**
 
 return listener regist status
 
